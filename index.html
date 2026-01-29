@@ -1,0 +1,176 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+  
+
+  <header class="text-gray-400 bg-gray-900 body-font">
+  <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+    <a class="flex title-font font-medium items-center text-white mb-4 md:mb-0">
+      <img height="100" width="100" src="https://daraz.com/wp-content/uploads/2022/01/Landscape.png" alt="">
+      
+    </a>
+    <nav class="md:ml-auto flex flex-wrap items-center text-base justify-center">
+      <a class="mr-5 hover:text-white">Save More on App</a>
+      <a class="mr-5 hover:text-white">Sell On Daraz</a>
+      <a class="mr-5 hover:text-white">Help & Support</a>
+      <a class="mr-5 hover:text-white">زبان تبدیل کریں</a>
+    </nav>
+    <button class="inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0">Button
+      <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-1" viewBox="0 0 24 24">
+        <path d="M5 12h14M12 5l7 7-7 7"></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+
+
+<div id="default-carousel" class="relative w-full" data-carousel="slide">
+    <!-- Carousel wrapper -->
+    <div class="relative h-56 overflow-hidden rounded-base md:h-96">
+         <!-- Item 1 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://img.lazcdn.com/us/domino/5a8ab1af-6d17-413c-9aec-c702be4322bd_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
+        <!-- Item 2 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://img.lazcdn.com/us/domino/4fc1c97a-d588-476b-b5fa-eead5f82ea2b_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
+        <!-- Item 3 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://img.lazcdn.com/us/domino/7ef00093-4ac5-4c63-ab1a-62cc141a4247_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
+        <!-- Item 4 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://img.lazcdn.com/us/domino/261024d2-bee0-48be-87cb-2e02588c725c_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
+        <!-- Item 5 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <img src="https://img.lazcdn.com/us/domino/14dbc209-757f-43f6-91e8-1070b394fc09_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
+    </div>
+    <!-- Slider indicators -->
+    <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+        <button type="button" class="w-3 h-3 rounded-base" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+        <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+        <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+        <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+        <button type="button" class="w-3 h-3 rounded-base" aria-current="false" aria-label="Slide 5" data-carousel-slide-to="4"></button>
+    </div>
+    <!-- Slider controls -->
+    <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+            <span class="sr-only">Previous</span>
+        </span>
+    </button>
+    <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+            <span class="sr-only">Next</span>
+        </span>
+    </button>
+</div>
+<section class="text-gray-400 bg-gray-900 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a  href="product.html"  class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://img.drz.lazcdn.com/static/pk/p/ab5135ffd822bd086e8360e0693ef300.png_400x400q80.png_.avif">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Headphone</h3>
+          <h2 class="text-white title-font text-lg font-medium">Airpod Pro Air Pro TWS Airpods Wireless Earbuds Bluetooth Double Earphones , Charging power bank Case Compatible for All Devices</h2>
+          <p class="mt-1">Rs. 737</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://img.drz.lazcdn.com/static/pk/p/60ffc16335c44658d2024d9ddbe52108.jpg_200x200q80.jpg_.avif">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Winter Wool</h3>
+          <h2 class="text-white title-font text-lg font-medium">Unisex Winter Wool Beanie with Neck Warmer Set - Warm, Stylish, Soft for Men and Women</h2>
+          <p class="mt-1">Rs. 395</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://img.drz.lazcdn.com/g/kf/S7de85ea1ff734e3598b4b00563cbf621v.jpg_200x200q80.jpg_.avif">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">IPhone Dummy mobile</h3>
+          <h2 class="text-white title-font text-lg font-medium">IPhone Dummy mobile (Give this Mobile gift to your Child And Save your mobile)</h2>
+          <p class="mt-1">Rs. 856</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://img.drz.lazcdn.com/g/kf/S33c932e16f464ad289496bc13700269bc.jpg_200x200q80.jpg_.avif">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">NOKIA 105 DUAL SIM</h3>
+          <h2 class="text-white title-font text-lg font-medium">NOKIA 105 DUAL SIM _ WITH BOX CHARGER _ LONG LASTING BATTERY _ DUBAI STOCK SAME AS ORIGINAL</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://img.drz.lazcdn.com/static/pk/p/41b898eeea49cff4c3287ee74db21b4d.png_200x200q80.png_.avif">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Pack of 12 Mercedes</h3>
+          <h2 class="text-white title-font text-lg font-medium">Pack of 12 Mercedes Benz AMG Tin Metal Body Car Jeep Pull Back Die Cast Model Mercedes Benz G Class Wagon Toy Car For Kids 1'64 Scale High Quality Car Diecast Metal Cars Toys Vehicles For Kid, Metal Auto Racing Cars Children Toys Gifts</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://img.drz.lazcdn.com/static/pk/p/7d7fdc42e8146b80c9b34e1d5d81cc53.jpg_200x200q80.jpg_.avif">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Histro Grip </h3>
+          <h2 class="text-white title-font text-lg font-medium">Histro Grip Strength Trainer (Adjustable), Hand Grip Strengthener, Exerciser, Hand Gripper Adjustable Resistance Automatic Counting Non-Slip Hand Grip Strength Trainer Fingers Wrist Forearm Exerciser Workout Gear Home Gym Exercise Equipment Hand</h2>
+          <p class="mt-1">Rs. 103</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://img.drz.lazcdn.com/static/pk/p/b33834520d5e57524d8c46159505daba.jpg_720x720q80.jpg_.webp">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Laptop bag,</h3>
+          <h2 class="text-white title-font text-lg font-medium">Laptop bag, Backpacks Travel bag</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://img.drz.lazcdn.com/static/pk/p/c32ae5fe43f23d123b566ac0e35f65a5.jpg_200x200q80.jpg_.avif">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">Auto Glock soft</h3>
+          <h2 class="text-white title-font text-lg font-medium">Semi - Auto Glock soft Bullet Toy Gun for Boys - Automatic Toy Gun and Manual toy Blaster Gun with Foam Darts & Silencer | Outdoor Shooting Gift</h2>
+          <p class="mt-1">Rs. 1,070</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+  </body>
+</html>
